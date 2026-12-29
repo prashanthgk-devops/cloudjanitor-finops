@@ -2,11 +2,13 @@
 
 ## What's Inside
 
-- Planned — IAM least-privilege policy, EC2 inventory script, and networking notes.
+- iam/cloudjanitor-readonly-policy.json — least-privilege read-only IAM policy for inspecting EC2, EBS volumes, snapshots, and Elastic IPs.
+
+- scripts/net-and-iam-check.sh — simple networking and AWS caller identity check script.
 
 ## How to Run:
 
-- Coming with Day 10 lab scripts.
+- ./scripts/net-and-iam-check.sh
 
 ## Real Errors & Fixes:
 
