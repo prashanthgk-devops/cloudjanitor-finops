@@ -12,4 +12,5 @@
 
 ## Real Errors & Fixes:
 
-- Will be logged as real lab errors occur.
+- aws sts get-caller-identity failed with NoCredentials (Unable to locate credentials) — AWS CLI is installed, but no IAM credentials are configured yet until the card-free AWS India Free Plan account is set up and configured.
+
