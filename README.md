@@ -6,9 +6,19 @@
 
 - scripts/net-and-iam-check.sh — simple networking and AWS caller identity check script.
 
+- scripts/ec2-inventory-check.sh — simple EC2 instances, EBS volumes, and Elastic IPs check in ap-south-1.
+
+- scripts/vpc-s3-audit.sh — basic VPC, subnet, security group, and S3 bucket check in ap-south-1.
+
+
 ## How to Run:
 
 - ./scripts/net-and-iam-check.sh
+
+- ./scripts/ec2-inventory-check.sh
+
+- ./scripts/vpc-s3-audit.sh
+
 
 ## Real Errors & Fixes:
 
