@@ -14,6 +14,13 @@
 
 - scripts/vpc-s3-audit.sh — Audits default VPCs, subnets, security groups, and S3 buckets in ap-south-1 .
 
+## Project Structure
+
+- iam/ — Least-privilege IAM read-only policy JSON for CloudJanitor checks.
+
+- scripts/ — Bash scripts for network/IAM checks, EC2 inventory, and VPC/S3 audits.
+
+
 ## How to Run:
 
 - ./scripts/net-and-iam-check.sh
