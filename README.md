@@ -10,6 +10,9 @@
 
 - scripts/vpc-s3-audit.sh — basic VPC, subnet, security group, and S3 bucket check in ap-south-1.
 
+- scripts/ec2-inventory-check.sh — Lists EC2 instances and their states in the configured AWS region.
+
+- scripts/vpc-s3-audit.sh — Audits default VPCs, subnets, security groups, and S3 buckets in ap-south-1.
 
 ## How to Run:
 
